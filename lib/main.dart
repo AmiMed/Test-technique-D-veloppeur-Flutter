@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'features/screens/splash/splash_screen.dart';
+import 'core/theme/app_theme.dart';
+import 'features/navigation/root_shell.dart';
 
 void main() {
-  WidgetsFlutterBinding.ensureInitialized();
   runApp(const LeRevenuApp());
 }
 
@@ -12,10 +12,10 @@ class LeRevenuApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
       title: 'Le Revenu',
-      theme: ThemeData(primarySwatch: Colors.blue),
-      home: const SplashScreen(), 
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme.light,
+      home: const RootShell(),
     );
   }
 }
